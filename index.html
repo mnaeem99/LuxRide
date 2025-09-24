@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxRide - Your Ride, Your Way</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=PP+Agrandir:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>LuxRide</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <button class="nav-cta" onclick="scrollToBooking()">Book Now</button>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="hero-particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Join a</span>
+                    <span class="title-line accent">Fair Journey</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Premium rides at your fingertips. Experience luxury, safety, and convenience with every journey.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToBooking()">
+                        <i class="fas fa-download"></i>
+                        Download App
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-play"></i>
+                        Learn More
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Riders</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Service</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="car-mockup">
+                    <div class="car-container">
+                        <div class="luxury-car">
+                            <div class="car-body"></div>
+                            <div class="car-wheels">
+                                <div class="wheel"></div>
+                                <div class="wheel"></div>
+                            </div>
+                            <div class="car-lights"></div>
+                        </div>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="floating-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="floating-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="floating-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div> -->
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Three simple steps to your perfect ride</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="step-title">Book</h3>
+                    <p class="step-description">
+                        Enter your pickup and destination locations. 
+                        Choose your preferred vehicle type and time.
+                    </p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3 class="step-title">Ride</h3>
+                    <p class="step-description">
+                        Track your driver in real-time. 
+                        Get notified when they arrive.
+                    </p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-flag-checkered"></i>
+                    </div>
+                    <h3 class="step-title">Arrive</h3>
+                    <p class="step-description">
+                        Enjoy a comfortable ride to your destination. 
+                        Pay seamlessly through the app.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose LuxRide</h2>
+                <p class="section-subtitle">Premium features for the ultimate ride experience</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Safe Rides</h3>
+                    <p class="feature-description">
+                        All drivers are background-checked and vehicles are regularly inspected for your safety.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="feature-title">24/7 Service</h3>
+                    <p class="feature-description">
+                        Available around the clock, whenever you need a ride, day or night.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 class="feature-title">Multiple Payment Options</h3>
+                    <p class="feature-description">
+                        Pay with credit cards, digital wallets, or cash. Your choice, your convenience.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="feature-title">Premium Cars</h3>
+                    <p class="feature-description">
+                        Choose from luxury sedans, SUVs, and premium vehicles for every occasion.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Real-time Tracking</h3>
+                    <p class="feature-description">
+                        Track your ride in real-time and share your location with friends and family.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3 class="feature-title">Transparent Pricing</h3>
+                    <p class="feature-description">
+                        No hidden fees. See the exact fare before you book with upfront pricing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Driver & Vehicle Quality Section -->
+    <section class="quality-section">
+        <div class="container">
+            <div class="quality-content">
+                <div class="quality-text">
+                    <h2 class="section-title">Premium Quality, Every Time</h2>
+                    <p class="section-subtitle">
+                        Our commitment to excellence ensures every ride meets the highest standards 
+                        of comfort, safety, and reliability.
+                    </p>
+                    <div class="quality-features">
+                        <div class="quality-feature">
+                            <i class="fas fa-user-check"></i>
+                            <div>
+                                <h4>Vetted Drivers</h4>
+                                <p>Professional drivers with clean records and excellent ratings</p>
+                            </div>
+                        </div>
+                        <div class="quality-feature">
+                            <i class="fas fa-car-side"></i>
+                            <div>
+                                <h4>Luxury Fleet</h4>
+                                <p>Premium vehicles maintained to the highest standards</p>
+                            </div>
+                        </div>
+                        <div class="quality-feature">
+                            <i class="fas fa-star"></i>
+                            <div>
+                                <h4>5-Star Service</h4>
+                                <p>Consistently rated excellent by our customers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quality-visual">
+                    <div class="car-showcase">
+                        <div class="car-image">
+                            <div class="luxury-car-large">
+                                <div class="car-body-large"></div>
+                                <div class="car-wheels-large">
+                                    <div class="wheel-large"></div>
+                                    <div class="wheel-large"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="quality-badges">
+                            <div class="badge">
+                                <i class="fas fa-award"></i>
+                                <span>Premium</span>
+                            </div>
+                            <div class="badge">
+                                <i class="fas fa-lock"></i>
+                                <span>Secure</span>
+                            </div>
+                            <div class="badge">
+                                <i class="fas fa-heart"></i>
+                                <span>Loved</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Transparency Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Transparent Pricing</h2>
+                <p class="section-subtitle">No hidden fees, no surprises. Just honest, upfront pricing.</p>
+            </div>
+            <div class="pricing-content">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Upfront Pricing</h3>
+                        <p>See exactly what you'll pay before you book</p>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>No surge pricing</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>No hidden fees</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Price locked at booking</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Multiple payment options</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-visual">
+                    <div class="price-calculator">
+                        <div class="calculator-header">
+                            <h4>Fare Calculator</h4>
+                        </div>
+                        <div class="calculator-content">
+                            <div class="route-display">
+                                <div class="route-point">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Downtown</span>
+                                </div>
+                                <div class="route-line"></div>
+                                <div class="route-point">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Airport</span>
+                                </div>
+                            </div>
+                            <div class="fare-display">
+                                <span class="fare-amount">$24.50</span>
+                                <span class="fare-label">Estimated Fare</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Real experiences from satisfied riders</p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-card active" data-slide="0">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <span>★★★★★</span>
+                            </div>
+                            <p class="testimonial-text">
+                                "LuxRide has completely transformed my daily commute. The drivers are professional, 
+                                the cars are immaculate, and the service is consistently excellent."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar"></div>
+                                <div class="author-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <p>Business Executive</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-slide="1">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <span>★★★★★</span>
+                            </div>
+                            <p class="testimonial-text">
+                                "The transparency in pricing is refreshing. No surprises, no hidden fees. 
+                                Just premium service at a fair price."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar"></div>
+                                <div class="author-info">
+                                    <h4>Michael Chen</h4>
+                                    <p>Tech Entrepreneur</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-slide="2">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <span>★★★★★</span>
+                            </div>
+                            <p class="testimonial-text">
+                                "24/7 availability means I can always count on LuxRide, whether it's an early 
+                                morning flight or a late night out."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar"></div>
+                                <div class="author-info">
+                                    <h4>Emily Rodriguez</h4>
+                                    <p>Frequent Traveler</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-prev" onclick="changeTestimonial(-1)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="testimonial-dots">
+                        <span class="dot active" onclick="goToTestimonial(0)"></span>
+                        <span class="dot" onclick="goToTestimonial(1)"></span>
+                        <span class="dot" onclick="goToTestimonial(2)"></span>
+                    </div>
+                    <button class="testimonial-next" onclick="changeTestimonial(1)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+        <iframe src="https://52-88-123-23.nip.io/booking/form/mnaeem/8294592c-8319-4ad6-923a-986c1d41a3c2" frameborder="1"></iframe>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Book Your Ride Now</h2>
+                <p>Experience luxury transportation at your fingertips</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary" onclick="scrollToBooking()">
+                        <i class="fas fa-car"></i>
+                        Book a Ride
+                    </button>
+                    <button class="btn-outline">
+                        <i class="fas fa-download"></i>
+                        Download App
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LuxRide</h3>
+                    <p>Premium transportation services for the modern world. Your ride, your way.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Airport Transfers</a></li>
+                        <li><a href="#">City Rides</a></li>
+                        <li><a href="#">Corporate Travel</a></li>
+                        <li><a href="#">Special Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Safety</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download</h4>
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <span>Download on the</span>
+                                <strong>App Store</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="download-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <span>Get it on</span>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxRide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
